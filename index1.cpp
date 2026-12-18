@@ -12,6 +12,9 @@ void flush_line(void) {
         ;
 }
 
+
+
+
 Node *node_create(int value) {
     Node *p = (Node *)malloc(sizeof(Node));
     if (p == NULL) {
